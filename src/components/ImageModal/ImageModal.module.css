@@ -1,0 +1,75 @@
+.Modal {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 80%;
+	max-width: 800px;
+	background: white;
+	padding: 20px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+	z-index: 1000;
+}
+
+.Overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.5);
+	z-index: 999;
+}
+
+.ImageInfo {
+	position: absolute;
+	opacity: 1.8;
+	font-size: 10px;
+	color: black;
+}
+
+.InfoResolution {
+	margin: 0;
+	bottom: 5px;
+	right: 5px;
+}
+
+.ModalImage {
+	object-fit: contain;
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+	max-height: 90vh;
+}
+
+.ModalLoader {
+	position: absolute;
+	z-index: -1;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.CloseBtn {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	width: 36px;
+	height: 36px;
+	border: none;
+	border-radius: 50%;
+	background: rgba(0, 0, 0, 0.6);
+	color: white;
+	font-size: 20px;
+	font-weight: bold;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: all 0.2s ease;
+}
+
+.CloseBtn:hover {
+	background: rgba(0, 0, 0, 0.8);
+	transform: scale(1.1);
+}
